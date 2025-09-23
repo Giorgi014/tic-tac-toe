@@ -1,7 +1,5 @@
-const Strike = () => {
-  return (
-    <div>Stike</div>
-  )
-}
+const Strike = ({ strikeClass }) => {
+  return <div className={`strike ${strikeClass}`}></div>;
+};
 
-export default Strike
+export default Strike;
